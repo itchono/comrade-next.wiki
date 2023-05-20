@@ -17,6 +17,7 @@ The purpose of this page is to outline planned features for Comrade NEXT.
 ## Macros
 * Completely transform the macro language into a restricted subset of Python using [`asteval`](https://newville.github.io/asteval/)
    * Add in full feature functionality from Comrade V6 System (e.g. using random methods)
+* Allow for evaluation of any available slash command using classic prefixed commands, converting arguments automatically as needed
 
 ## Reminders
 * Reworked system to function similarly to Slack's reminders
