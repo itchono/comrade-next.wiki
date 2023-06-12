@@ -25,3 +25,7 @@ Once you enter the initial command, Comrade will send you the first post. Send a
 ### Demo
 ![CPT2306072219-730x300](https://github.com/itchono/comrade-next/assets/54449457/bdac4f47-6dbc-4943-ad39-502bfe569585)
 
+### Can't see this command in DMs?
+Make sure you turn on this option.
+![image](https://github.com/itchono/comrade-next/assets/54449457/170ab1de-b4c8-40bf-a345-230eefc2cd22)
+
