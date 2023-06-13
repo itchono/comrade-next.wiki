@@ -33,7 +33,8 @@ Anyone who has access to the channel can advance posts. Your session will persis
 3. Someone else runs `/booru`
 
 ### Demo
-![CPT2306072219-730x300](https://github.com/itchono/comrade-next/assets/54449457/bdac4f47-6dbc-4943-ad39-502bfe569585)
+![CPT2306131823-545x466](https://github.com/itchono/comrade-next/assets/54449457/c0fd79a2-fa24-47e0-821b-5b166aca5f8b)
+
 
 ## `/nhentai_gallery`
 Retrieve an NHentai gallery by gallery number.
@@ -54,6 +55,13 @@ Anyone who has access to the channel can advance pages. Your session will persis
 2. You read through all the pages in the gallery
 3. Someone else runs `/nhentai_gallery`
 
+### Demo (cropped)
+![image](https://github.com/itchono/comrade-next/assets/54449457/e2a25c99-9652-401a-84a2-b3531c96f0d7)
+![image](https://github.com/itchono/comrade-next/assets/54449457/839c6119-7315-4f17-844c-91de77801482)
+
+
+---
+
 ## `/nhentai_search`
 Search for an NHentai gallery using tags
 
@@ -63,4 +71,24 @@ Search for an NHentai gallery using tags
 | `query` |  Tags to search for, i.e. what you would type into the search bar on nhentai.net | e.g, "alp love live english" |
 
 ### Result
+Comrade will send you a menu containing all the results it found, split into pages of 25 results at a time. Use the dropdown selector to pick a gallery from a given page, and navigate between pages using the buttons.
 
+#### Picking a gallery
+Picking a gallery using the selector menu will start a session just as if you had used `/nhentai_gallery. Similarly to above, your session will persist until either:
+1. The bot restarts
+2. You read through all the pages in the gallery
+3. Someone else runs `/nhentai_gallery`
+4. You pick another gallery to read
+
+#### Button Navigation
+The buttons will generally have the format:
+(First Page) (Previous Page) (Current Page) (Next Page) (Last Page)
+
+The selector menu will work until:
+1. The bot restarts
+2. Someone else runs `/nhentai_search`
+
+With exceptions if e.g. you're on the first page or the gallery is less than 5 pages in length.
+
+### Demo
+![CPT2306131833-500x182](https://github.com/itchono/comrade-next/assets/54449457/c8be05cd-3634-4b90-baee-2b579810970f)
