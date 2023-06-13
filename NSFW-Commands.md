@@ -1,4 +1,3 @@
-# NSFW Commands
 This page contains all of the commands usable only in NSFW channels (as well as related supporting commands)
 
 **These commands can only be used in channels marked as NSFW on servers**.
