@@ -12,3 +12,6 @@ Records your voice channel and saves it as a file.
 
 ### Result
 Comrade will join the voice channel you are in for `duration` seconds, record everyone speaking, disconnect, and then upload an MP3 of the recording to the channel where you invoked the command.
+
+
+
