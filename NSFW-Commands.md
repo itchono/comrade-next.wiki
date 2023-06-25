@@ -62,6 +62,19 @@ Anyone who has access to the channel can advance pages. Your session will persis
 ### Technical Note: Caching
 Images which have already been downloaded previously will be loaded from a cache the next time a gallery is called. This allows for much faster viewing of galleries which have already been loaded.
 
+-----
+## `/nhentai gpage`
+Skip to a certain page in the current gallery.
+
+### Invocation
+| Argument | Description | Valid Values |
+|:----------|:-------------|:--------------|
+| `page` |  Page number | 1, 2, 3... (to the last page) |
+
+### Result
+Comrade will send the page corresponding to the one requested. You can then click "Next Page", etc.
+
+If the the page you requested lies beyond the end of the gallery, Comrade will send you an error message indicating this.
 
 ---
 
@@ -96,16 +109,4 @@ With exceptions if e.g. you're on the first page or the gallery is less than 5 p
 ### Demo
 ![CPT2306131833-500x182](https://github.com/itchono/comrade-next/assets/54449457/c8be05cd-3634-4b90-baee-2b579810970f)
 
------
-## `/nhentai gpage`
-Skip to a certain page in the current gallery.
 
-### Invocation
-| Argument | Description | Valid Values |
-|:----------|:-------------|:--------------|
-| `page` |  Page number | 1, 2, 3... (to the last page) |
-
-### Result
-Comrade will send the page corresponding to the one requested. You can then click "Next Page", etc.
-
-If the the page you requested lies beyond the end of the gallery, Comrade will send you an error message indicating this.
